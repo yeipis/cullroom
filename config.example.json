@@ -1,0 +1,39 @@
+{
+  "libraryRoot": "C:\\Users\\username\\Pictures\\Photos",
+  "trashDir": "C:\\Users\\username\\Pictures\\CullroomTrash",
+  "dataDir": ".data",
+  "port": 5178,
+  "takeoutDefaultPath": "C:\\Users\\username\\Downloads\\Takeout",
+  "folderPriority": [
+    "*\\De mi cámara",
+    "*\\Retratos",
+    "*\\Cámara lenta",
+    "*\\Cine",
+    "*\\Selfies",
+    "*\\Panorámicas",
+    "*\\Grabaciones de pantalla",
+    "*\\Capturas",
+    "*\\WhatsApp",
+    "*\\Instagram",
+    "*\\Snapchat",
+    "*\\Live Photos",
+    "*\\Favoritos",
+    "*\\Vídeos",
+    "*\\Recientes",
+    "*\\Guardados recientemente"
+  ],
+  "thresholds": {
+    "blurSharpness": 60,
+    "minBrightness": 20,
+    "maxBrightness": 245,
+    "minMegapixels": 0.5,
+    "screenshotScoreMin": 3,
+    "burstWindowSeconds": 120,
+    "burstHammingMax": 10,
+    "globalSimilarHammingMax": 4,
+    "albumGapHours": 6,
+    "albumJumpKm": 50,
+    "albumMinCount": 15
+  },
+  "geminiApiKey": ""
+}

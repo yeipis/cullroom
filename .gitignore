@@ -1,0 +1,13 @@
+node_modules/
+.data/
+config.json
+*.local.*
+.env
+.env.*
+web/dist/
+dist/
+.local-test/
+*.db
+*.db-wal
+*.db-shm
+*.log
